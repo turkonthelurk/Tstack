@@ -1,0 +1,12 @@
+{
+  "name": "Tstack",
+  "version": "1.0.0",
+  "description": "29 Antigravity-native engineering, verification, Obsidian vault, and writing skills adapted from Lauren Tan's (@poteto) pstack, noodle, and brainmaxxing.",
+  "author": {
+    "name": "turkonthelurk",
+    "url": "https://github.com/turkonthelurk"
+  },
+  "homepage": "https://github.com/turkonthelurk/Tstack",
+  "repository": "https://github.com/turkonthelurk/Tstack",
+  "license": "MIT"
+}
