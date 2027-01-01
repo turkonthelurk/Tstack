@@ -7,7 +7,7 @@ Every skill in this repo works out of the box in Antigravity with no Cursor or C
 ## What was adapted for Antigravity
 
 - Stripped Cursor, Codex, and Noodle-only metadata (`disable-model-invocation`, `paths`, `schedule`, `agents/openai.yaml`, and `.noodle/` references).
-- Updated tool, skill-path, and transcript instructions to Antigravity conventions (`invoke_subagent`, `update_steps`, `.agents/skills/`, `~/.gemini/skills/`, and `<appDataDir>/brain/<conversation-id>/.system_generated/logs/transcript.jsonl`).
+- Updated tool, skill-path, and transcript instructions to Antigravity conventions (`invoke_subagent`, `update_steps`, `.agents/skills/`, `~/.gemini/config/skills/`, and `<appDataDir>/brain/<conversation-id>/.system_generated/logs/transcript.jsonl`).
 - Removed broken cross-references to uninstalled skills:
   - Inlined core type-safety rules into `typescript-best-practices` and blinding/structure rules into `no-prose`.
   - Made `interrogate` self-contained while keeping its verbatim adversary brief and rerun-to-prove rule.
@@ -34,7 +34,10 @@ npx skills add turkonthelurk/Tstack
 Copy any skill folder from `skills/<name>/` into:
 
 - **Project-local:** `<your-repo>/.agents/skills/<name>/`
-- **Global:** `~/.gemini/skills/<name>/` (or `~/.gemini/config/skills/<name>/`)
+- **Global (Desktop App, CLI, and IDE):** `~/.gemini/config/skills/<name>/` (or cross-tool `~/.agents/skills/<name>/`). Note: `~/.gemini/skills/` is read only by the Antigravity CLI locally (and by Remote Agents VMs)—the Desktop App ignores it.
+- **Global without copying (Desktop App & CLI):** point `~/.gemini/config/skills.json` at your local `Tstack/skills` directory.
+
+> Remote personal skills uploaded via **Plugins > Skills** apply only to Remote Agents sessions and do not sync down to local desktop projects.
 
 ## All 29 skills
 

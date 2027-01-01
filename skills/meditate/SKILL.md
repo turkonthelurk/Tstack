@@ -14,11 +14,11 @@ Use `update_steps` to track progress through these steps.
 
 ### 1. Build snapshots
 
-Pick the vault directory (`brain/`, `research/`, or the directory the user names). Then build snapshots with `<skill dir>/scripts/snapshot.sh` (for example `~/.gemini/skills/meditate/scripts/snapshot.sh`):
+Pick the vault directory (`brain/`, `research/`, or the directory the user names). Then locate `<skill dir>` (where `meditate` is installed—for example `~/.gemini/config/skills/meditate`, `~/.gemini/config/plugins/Tstack/skills/meditate`, `.agents/skills/meditate`, or `~/.gemini/skills/meditate` in CLI/Remote) and build snapshots with `<skill dir>/scripts/snapshot.sh`:
 
 ```bash
-sh ~/.gemini/skills/meditate/scripts/snapshot.sh <vault-dir> /tmp/vault-snapshot.md
-sh ~/.gemini/skills/meditate/scripts/snapshot.sh .agents/skills/ /tmp/skills-snapshot.md
+sh "<skill dir>/scripts/snapshot.sh" <vault-dir> /tmp/vault-snapshot.md
+sh "<skill dir>/scripts/snapshot.sh" .agents/skills/ /tmp/skills-snapshot.md
 ```
 
 Files are delimited with `=== path/to/file.md ===` headers. Locate any existing instruction files (`AGENTS.md`, `GEMINI.md`, `CLAUDE.md`) and `.agents/rules/` files.

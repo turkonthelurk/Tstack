@@ -12,10 +12,10 @@ Use `update_steps` to track progress through these steps.
 
 ### 1. Read the existing vault (if any)
 
-Pick the notes folder (`brain/`, `research/`, or the folder the user names). If one exists, build a snapshot with `~/.gemini/skills/meditate/scripts/snapshot.sh`:
+Pick the notes folder (`brain/`, `research/`, or the folder the user names). If one exists, locate the installed `meditate` skill directory (for example `~/.gemini/config/skills/meditate`, `~/.gemini/config/plugins/Tstack/skills/meditate`, `.agents/skills/meditate`, or `~/.gemini/skills/meditate` in CLI/Remote) and build a snapshot with `<meditate skill dir>/scripts/snapshot.sh`:
 
 ```bash
-sh ~/.gemini/skills/meditate/scripts/snapshot.sh <vault-dir> /tmp/vault-snapshot-ruminate.md
+sh "<meditate skill dir>/scripts/snapshot.sh" <vault-dir> /tmp/vault-snapshot-ruminate.md
 ```
 
 Pass the snapshot path to each analysis subagent. If no notes vault exists, note existing `AGENTS.md` / `.agents/skills/` rules instead and route findings there.
@@ -30,10 +30,10 @@ Check whichever conversation roots exist for the active project:
 
 ### 3. Extract conversations
 
-Run `~/.gemini/skills/ruminate/scripts/extract-conversations.py` to parse JSONL logs into readable text and split into batches:
+Locate `<skill dir>` (where `ruminate` is installed—for example `~/.gemini/config/skills/ruminate`, `~/.gemini/config/plugins/Tstack/skills/ruminate`, `.agents/skills/ruminate`, or `~/.gemini/skills/ruminate` in CLI/Remote) and run `<skill dir>/scripts/extract-conversations.py` to parse JSONL logs into readable text and split into batches:
 
 ```bash
-python3 ~/.gemini/skills/ruminate/scripts/extract-conversations.py "$OUT_DIR" \
+python3 "<skill dir>/scripts/extract-conversations.py" "$OUT_DIR" \
   --antigravity-dir "$HOME/.gemini/antigravity/brain" \
   --batches N
 ```

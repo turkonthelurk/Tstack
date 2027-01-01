@@ -8,7 +8,7 @@ Draw how a TLA+ system moves between states or how a Lean 4 proof works, in the 
 
 ## Run
 
-`<skill dir>/scripts/statechart` (where `<skill dir>` is the installed skill directory, for example `~/.gemini/skills/statechart`) runs `scripts/statechart.ts` with Node 22.18 to 22.x, Node 23.6 or later, Bun 1.1.5 or later, or Deno 2.0 or later. On native Windows, run `node --disable-warning=ExperimentalWarning <skill dir>/scripts/statechart.ts` with Node 22.18 to 22.x, or Node 23.6 or later. The first positional argument picks TLA+ or Lean 4 mode. `--out DIR` must be new or empty in both modes.
+`<skill dir>/scripts/statechart` (where `<skill dir>` is the installed skill directory, for example `~/.gemini/config/skills/statechart`, `~/.gemini/config/plugins/Tstack/skills/statechart`, `.agents/skills/statechart`, or `~/.gemini/skills/statechart` in CLI/Remote) runs `scripts/statechart.ts` with Node 22.18 to 22.x, Node 23.6 or later, Bun 1.1.5 or later, or Deno 2.0 or later. On native Windows, run `node --disable-warning=ExperimentalWarning <skill dir>/scripts/statechart.ts` with Node 22.18 to 22.x, or Node 23.6 or later. The first positional argument picks TLA+ or Lean 4 mode. `--out DIR` must be new or empty in both modes.
 
 ### TLA+ models
 
